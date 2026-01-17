@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PodCookie - Quiz</title>
+    <link rel="stylesheet" href="style.css"> <!-- CSS principal -->
+    <link rel="stylesheet" href="quiz.css"> <!-- CSS do quiz -->
+    <style>
+        .answer {
+            display: none;
+            /* Ocultar resposta inicialmente */
+            margin-top: 10px;
+            font-weight: bold;
+            color: #ffa500;
+        }
+
+        .show-answer {
+            background-color: #ffa500;
+            color: #1c1c1c;
+            border: none;
+            padding: 5px 10px;
+            border-radius: 5px;
+            cursor: pointer;
+            margin-top: 10px;
+            transition: background-color 0.3s ease;
+        }
+
+        .show-answer:hover {
+            background-color: #ff7f00;
+            /* Mudar cor ao passar o mouse */
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <div class="logo">
+            <img src="imagens/podcookie.png" alt="Logo PodCookie" width="400" height="100">
+        </div>
+        <nav>
+            <ul>
+                <li><a href="index.html">PodCookie</a></li>
+                <li><a href="videos.html">Vídeos e Temas</a></li>
+                <li><a href="quiz.html">Quiz</a></li>
+                <li><a href="softskill.html">Soft Skill</a></li>
+            </ul>
+        </nav>
+        <div class="search-login">
+            <input type="text" placeholder="Buscar...">
+            <li><a href="login.html"><button>Login</button></a></li>
+            <li><a href="cadastro.html"><button>Cadastre-se</button></a></li>
+        </div>
+    </header>
+
+    <h1 class="quiz-title">Quiz PodCookie</h1>
+
+    <div class="quiz-question">
+        <h2>1. O que são cookies em relação à web?</h2>
+        <ul>
+            <li><input type="radio" name="q1"> a. Pequenos arquivos de imagem</li>
+            <li><input type="radio" name="q1"> b. Recursos visuais em páginas da web</li>
+            <li><input type="radio" name="q1"> c. Pequenos arquivos de texto</li>
+            <li><input type="radio" name="q1"> d. Elementos de design gráfico</li>
+        </ul>
+        <button class="show-answer" onclick="document.getElementById('answer1').style.display='block'">Mostrar
+            Resposta</button>
+        <p id="answer1" class="answer">Resposta: c. Pequenos arquivos de texto</p>
+    </div>
+
+    <div class="quiz-question">
+        <h2>2. Qual é o principal objetivo dos cookies em um site?</h2>
+        <ul>
+            <li><input type="radio" name="q2"> a. Armazenar imagens e vídeos</li>
+            <li><input type="radio" name="q2"> b. Controlar o layout da página</li>
+            <li><input type="radio" name="q2"> c. Rastrear informações e manter estados de sessão</li>
+            <li><input type="radio" name="q2"> d. Executar animações em JavaScript</li>
+        </ul>
+        <button class="show-answer" onclick="document.getElementById('answer2').style.display='block'">Mostrar
+            Resposta</button>
+        <p id="answer2" class="answer">Resposta: c. Rastrear informações e manter estados de sessão</p>
+    </div>
+
+    <div class="quiz-question">
+        <h2>3. Em que parte do navegador os cookies são armazenados?</h2>
+        <ul>
+            <li><input type="radio" name="q3"> a. Na área de transferência</li>
+            <li><input type="radio" name="q3"> b. No histórico de navegação</li>
+            <li><input type="radio" name="q3"> c. Nos favoritos</li>
+            <li><input type="radio" name="q3"> d. No cache do navegador</li>
+        </ul>
+        <button class="show-answer" onclick="document.getElementById('answer3').style.display='block'">Mostrar
+            Resposta</button>
+        <p id="answer3" class="answer">Resposta: d. No cache do navegador</p>
+    </div>
+
+    <div class="quiz-question">
+        <h2>4. Qual é a função de uma biblioteca no desenvolvimento web?</h2>
+        <ul>
+            <li><input type="radio" name="q4"> a. Armazenar imagens e recursos gráficos</li>
+            <li><input type="radio" name="q4"> b. Realizar cálculos matemáticos complexos</li>
+            <li><input type="radio" name="q4"> c. Fornecer conjuntos de código pré-escritos para simplificar o
+                desenvolvimento</li>
+            <li><input type="radio" name="q4"> d. Rastrear informações do usuário</li>
+        </ul>
+        <button class="show-answer" onclick="document.getElementById('answer4').style.display='block'">Mostrar
+            Resposta</button>
+        <p id="answer4" class="answer">Resposta: c. Fornecer conjuntos de código pré-escritos para simplificar o
+            desenvolvimento</p>
+    </div>
+
+    <div class="quiz-question">
+        <h2>5. Qual das seguintes bibliotecas é amplamente utilizada para criação de interfaces de usuário em
+            JavaScript?</h2>
+        <ul>
+            <li><input type="radio" name="q5"> a. jQuery</li>
+            <li><input type="radio" name="q5"> b. Node.js</li>
+            <li><input type="radio" name="q5"> c. Angular</li>
+            <li><input type="radio" name="q5"> d. Bootstrap</li>
+        </ul>
+        <button class="show-answer" onclick="document.getElementById('answer5').style.display='block'">Mostrar
+            Resposta</button>
+        <p id="answer5" class="answer">Resposta: c. Angular</p>
+    </div>
+
+    <div class="quiz-question">
+        <h2>6. O que é o DOM (Document Object Model) em desenvolvimento web?</h2>
+        <ul>
+            <li><input type="radio" name="q6"> a. Uma linguagem de programação</li>
+            <li><input type="radio" name="q6"> b. Uma biblioteca JavaScript</li>
+            <li><input type="radio" name="q6"> c. Uma representação em árvore de elementos HTML que permite a
+                manipulação de conteúdo da web</li>
+            <li><input type="radio" name="q6"> d. Um tipo de cookie</li>
+        </ul>
+        <button class="show-answer" onclick="document.getElementById('answer6').style.display='block'">Mostrar
+            Resposta</button>
+        <p id="answer6" class="answer">Resposta: c. Uma representação em árvore de elementos HTML que permite a
+            manipulação de conteúdo da web</p>
+    </div>
+
+    <div class="quiz-question">
+        <h2>7. Qual é o benefício de usar bibliotecas de design responsivo no desenvolvimento web?</h2>
+        <ul>
+            <li><input type="radio" name="q7"> a. Maior segurança</li>
+            <li><input type="radio" name="q7"> b. Maior velocidade de carregamento de página</li>
+            <li><input type="radio" name="q7"> c. Facilitar a criação de layouts que se ajustam automaticamente a
+                diferentes dispositivos e tamanhos de tela</li>
+            <li><input type="radio" name="q7"> d. Maior compatibilidade com navegadores antigos</li>
+        </ul>
+        <button class="show-answer" onclick="document.getElementById('answer7').style.display='block'">Mostrar
+            Resposta</button>
+        <p id="answer7" class="answer">Resposta: c. Facilitar a criação de layouts que se ajustam automaticamente a
+            diferentes dispositivos e tamanhos de tela</p>
+    </div>
+
+    <div class="quiz-question">
+        <h2>8. Qual das seguintes afirmações é verdadeira sobre cookies de sessão e cookies persistentes?</h2>
+        <ul>
+            <li><input type="radio" name="q8"> a. Cookies de sessão são mais seguros</li>
+            <li><input type="radio" name="q8"> b. Cookies de sessão são armazenados no servidor</li>
+            <li><input type="radio" name="q8"> c. Cookies persistentes são armazenados no navegador do usuário e
+                permanecem válidos após a sessão</li>
+            <li><input type="radio" name="q8"> d. Cookies de sessão são usados apenas para fins de rastreamento</li>
+        </ul>
+        <button class="show-answer" onclick="document.getElementById('answer8').style.display='block'">Mostrar
+            Resposta</button>
+        <p id="answer8" class="answer">Resposta: c. Cookies persistentes são armazenados no navegador do usuário e
+            permanecem válidos após a sessão</p>
+    </div>
+
+    <div class="quiz-question">
+        <h2>9. Qual biblioteca é frequentemente usada para criar animações e efeitos visuais em JavaScript?</h2>
+        <ul>
+            <li><input type="radio" name="q9"> a. jQuery</li>
+            <li><input type="radio" name="q9"> b. React</li>
+            <li><input type="radio" name="q9"> c. Three.js</li>
+            <li><input type="radio" name="q9"> d. GreenSock Animation Platform (GSAP)</li>
+        </ul>
+        <button class="show-answer" onclick="document.getElementById('answer9').style.display='block'">Mostrar
+            Resposta</button>
+        <p id="answer9" class="answer">Resposta: d. GreenSock Animation Platform (GSAP)</p>
+    </div>
+
+    <div class="quiz-question">
+        <h2>10. O que é o AJAX em desenvolvimento web?</h2>
+        <ul>
+            <li><input type="radio" name="q10"> a. Uma linguagem de programação</li>
+            <li><input type="radio" name="q10"> b. Uma biblioteca para criar gráficos vetoriais</li>
+            <li><input type="radio" name="q10"> c. Uma técnica que permite a atualização de conteúdo em uma página web
+                sem a necessidade de recarregar a página inteira</li>
+            <li><input type="radio" name="q10"> d. Um tipo de cookie de autenticação</li>
+        </ul>
+        <button class="show-answer" onclick="document.getElementById('answer10').style.display='block'">Mostrar
+            Resposta</button>
+        <p id="answer10" class="answer">Resposta: c. Uma técnica que permite a atualização de conteúdo em uma página web
+            sem a necessidade de recarregar a página inteira</p>
+    </div>
+
+    <footer>
+        <p>&copy; 2024 PodCookie Quiz. Todos os direitos reservados.</p>
+    </footer>
+</body>
+
+</html>

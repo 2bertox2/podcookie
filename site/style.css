@@ -1,0 +1,219 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #1c1c1c;
+    color: #fff;
+}
+
+header {
+    background-color: #4d4d4d;
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 90px;
+
+}
+
+.logo img {
+    width: 100px;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+}
+
+nav ul li {
+    margin-right: 20px;
+}
+
+nav ul li a {
+    color: #ffa500;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.search-login {
+    display: flex;
+    align-items: center;
+}
+
+.search-login input {
+    padding: 10px;
+    margin-right: 10px;
+    border: 2px solid #ffa500; /* Borda mais visível */
+    border-radius: 40px;
+    transition: border-color 0.3s ease;
+}
+
+.search-login input:focus {
+    outline: none;
+    border-color: #ff7f00; /* Mudança na cor da borda ao focar */
+    box-shadow: 0 0 5px rgba(255, 165, 0, 0.5); /* Sombra sutil ao focar */
+}
+
+.search-login button {
+    background-color: #ffa500;
+    color: #1c1c1c;
+    border: none;
+    padding: 10px 15px;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-right: 5px;
+    transition: background-color 0.3s ease, transform 0.3s ease; /* Efeitos de transição */
+}
+
+.search-login button:hover {
+    background-color: #ff7f00; /* Cor do botão ao passar o mouse */
+    transform: scale(1.05); /* Leve aumento no tamanho ao passar o mouse */
+}
+
+.search-login button:active {
+    transform: scale(0.95); /* Efeito de "pressionar" o botão */
+}
+
+main {
+    padding: 50px;
+    display: flex;
+    justify-content: space-around;
+}
+
+h1 {
+    color: #ffa500;
+    margin-bottom: 20px;
+    text-align: center;
+    font-size: 36px;
+    width: 100%;
+}
+
+.videos {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+
+.video-container {
+    background-color: #333;
+    padding: 20px;
+    border-radius: 10px;
+    width: 600px;
+    margin-bottom: 20px;
+}
+
+.video-container h2 {
+    color: #ffa500;
+    margin-top: 15px;
+}
+
+footer {
+    background-color: #4d4d4d;
+    text-align: center;
+    padding: 20px;
+    margin-top: 50px;
+    color: #fff;
+}
+
+footer p {
+    font-size: 14px;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #1c1c1c;
+    color: #fff;
+    margin: 0; /* Remove a margem do body */
+}
+
+header, footer {
+    width: 100%; /* Faz com que o header e footer ocupem toda a largura */
+    background-color: #4d4d4d;
+}
+
+.quiz-title {
+    color: #ffa500;
+    text-align: center;
+    margin: 20px 0;
+    font-size: 28px;
+}
+
+.quiz-question {
+    margin: 20px; /* Margem lateral para as perguntas */
+    background-color: #333; /* Fundo para as perguntas */
+    padding: 15px; /* Espaçamento interno */
+    border-radius: 5px; /* Cantos arredondados */
+}
+
+.quiz-question h2 {
+    font-size: 20px;
+    margin-bottom: 10px;
+}
+
+ul {
+    list-style-type: none; /* Remove os marcadores da lista */
+    padding-left: 0; /* Remove o padding padrão */
+    margin-bottom: 10px; /* Espaço abaixo das opções */
+}
+
+.show-answer {
+    padding: 10px;
+    background-color: #ffa500;
+    color: #1c1c1c;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+    margin-bottom: 10px; /* Espaço abaixo do botão */
+}
+
+.show-answer:hover {
+    background-color: #ff7f00;
+}
+
+.answer {
+    display: none; /* Inicialmente oculta a resposta */
+    background-color: #444;
+    padding: 10px;
+    border-radius: 5px;
+    color: #fff;
+}
+
+/* Exibe a resposta quando o botão é clicado */
+.show-answer:focus + .answer {
+    display: block; /* Mostra a resposta quando o botão é focado */
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+html, body {
+    height: 100%;
+    margin: 0;
+  }
+  
+  .center-page {
+    display: flex;
+    justify-content: center;  /* Centraliza horizontalmente */
+    align-items: center;      /* Centraliza verticalmente (opcional) */
+    height: 50vh;            /* Altura total da página */
+    width: 100%;               /* Ajuste a largura conforme necessário */
+    border: none;              /* Remove borda ao redor do vídeo */
+  }
+  
